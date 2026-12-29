@@ -1,6 +1,6 @@
 cask "browbro" do
-  version "0.1.7"
-  sha256 "95b0fa09a8ef9436ed52eb1d5ffae695fa1d86fb45a92c2bf59aa4050cf8c9db"
+  version "0.1.8"
+  sha256 "c0664060099a1f1ee05210780ee173456df178c45f49ce9c519a8ce2cc6ee691"
 
   url "https://github.com/tiagomoraes/browbro/releases/download/v#{version}/BrowBro.dmg",
       verified: "github.com/tiagomoraes/browbro/"
@@ -21,6 +21,7 @@ cask "browbro" do
 
   zap trash: [
     "~/Library/Application Support/BrowBro",
+    "~/Library/Preferences/cloud.tiagomoraes.browbro.plist",
     "~/Library/Preferences/so.aca.browbro.plist",
   ]
 end
