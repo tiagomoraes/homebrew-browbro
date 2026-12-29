@@ -1,6 +1,6 @@
 cask "browbro" do
-  version "0.1.8"
-  sha256 "c0664060099a1f1ee05210780ee173456df178c45f49ce9c519a8ce2cc6ee691"
+  version "0.1.9"
+  sha256 "55bf30b6539bb760427d6d89cf17cd4db177d69ccfc61eee3392ec7421f7b224"
 
   url "https://github.com/tiagomoraes/browbro/releases/download/v#{version}/BrowBro.dmg",
       verified: "github.com/tiagomoraes/browbro/"
